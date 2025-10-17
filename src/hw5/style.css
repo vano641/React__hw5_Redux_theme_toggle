@@ -1,0 +1,9 @@
+.dark-theme {
+    color:aliceblue;
+    background-color: black;
+}
+
+.light-theme {
+    color: black;
+    background-color: aliceblue;
+}
